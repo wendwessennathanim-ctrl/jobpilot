@@ -1,72 +1,84 @@
-# JobPilot report — 2026-12-20
+# JobPilot report — 2026-12-21
 
-Scanned sources returned **513** postings (513 new). Top score: **64**.
+Scanned sources returned **511** postings (511 new). Top score: **64**.
 
 
 ## Top matches
 
-1. **[64] Software Engineer, Intern, Summer 2027** — Superhuman (Hub - Berlin) · Arbeitnow
-   https://www.arbeitnow.com/jobs/companies/superhuman/software-engineer-intern-summer-2027-berlin-147138
+1. **[64] Werkstudent IT, Cloud & Automatisierung (m/w/d)** — twomynds (Cologne) · Arbeitnow
+   https://www.arbeitnow.com/jobs/companies/twomynds/werkstudent-it-cloud-automatisierung-cologne-53976
+   _Title matches "student" (+18) · 4 of your skills appear (+24) · Student / entry-level wording (+14)_
+2. **[64] Junior Data & Automation Engineer** — Pigment (Paris) · Arbeitnow
+   https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956
+   _Title matches "automation" (+18) · 5 of your skills appear (+24) · Student / entry-level wording (+14)_
+3. **[64] Internship - Software Engineer (Back, Fullstack)** — Pigment (Paris) · Arbeitnow
+   https://www.arbeitnow.fr/jobs/companies/pigment/internship-software-engineer-back-fullstack-paris-265598
+   _Title matches "intern" (+18) · 5 of your skills appear (+24) · Student / entry-level wording (+14)_
+4. **[64] Data Scientist Internship** — Pigment (Paris) · Arbeitnow
+   https://www.arbeitnow.fr/jobs/companies/pigment/data-scientist-internship-paris-43380
    _Title matches "intern" (+18) · 4 of your skills appear (+24) · Student / entry-level wording (+14)_
-2. **[60] News & Politics Editorial Intern, Her Campus - Spring & Summer 2027** — Her Campus Media (United States) · Himalayas
-   https://himalayas.app/companies/her-campus-media/jobs/news-politics-editorial-intern-her-campus-spring-summer-2027?utm_source=api
-   _Title matches "intern" (+18) · 2 of your skills appear (+12) · Student / entry-level wording (+14)_
-3. **[54] Werkstudent Sales M&A (m/w/d), remote** — Levaris Capital (Berlin) · Arbeitnow
-   https://www.arbeitnow.com/jobs/companies/levaris-capital/werkstudent-sales-ma-remote-berlin-292797
+5. **[58] Solutions Engineer intern** — Bigblue (Paris) · Arbeitnow
+   https://www.arbeitnow.fr/jobs/companies/bigblue/solutions-engineer-intern-paris-304655
+   _Title matches "intern" (+18) · 3 of your skills appear (+18) · Student / entry-level wording (+14)_
+6. **[58] Software Engineer Intern** — Bigblue (Paris) · Arbeitnow
+   https://www.arbeitnow.fr/jobs/companies/bigblue/software-engineer-intern-paris-420568
+   _Title matches "intern" (+18) · 3 of your skills appear (+18) · Student / entry-level wording (+14)_
+7. **[58] QA Automation Engineer, Oracle ERP** — Discord (USA) · Jobicy
+   https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp
+   _Title matches "automation" (+18) · 6 of your skills appear (+24) · Remote (+8)_
+8. **[54] Google Dialogflow Engineer** — Miratech (India) · Himalayas
+   https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer?utm_source=api
+   _5 of your skills appear (+24) · Student / entry-level wording (+14) · Remote (+8)_
+9. **[54] Working Student (f/m/x) Robot Remote Operator** — Magazino GmbH (Munich) · Arbeitnow
+   https://www.arbeitnow.com/jobs/companies/magazino-gmbh/working-student-robot-remote-operator-munich-347964
    _Title matches "student" (+18) · 1 of your skills appear (+6) · Student / entry-level wording (+14)_
-4. **[52] CRM Content Assistant – Working Student** — wolt (Berlin) · Arbeitnow
-   https://www.arbeitnow.com/jobs/companies/wolt/crm-content-assistant-working-student-berlin-409994
+10. **[54] Working Student - Finance & Operations (m/w/d, remote in DACH)** — Weflow (Berlin) · Arbeitnow
+   https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603
+   _Title matches "student" (+18) · 1 of your skills appear (+6) · Student / entry-level wording (+14)_
+11. **[52] Product Security Engineer - Junior+** — Banco Plata, S.A., Institución de Banca Múltiple (Remote) · Himalayas
+   https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api
+   _2 of your skills appear (+12) · Student / entry-level wording (+14) · Remote (+8)_
+12. **[52] Werkstudent:in Data Engineering / Medizininformatik (m/w/d) – 100 % remote** — Firemetrics GmbH (Berlin) · Arbeitnow
+   https://www.arbeitnow.com/jobs/companies/firemetrics-gmbh/werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729
+   _Title matches "student" (+18) · 3 of your skills appear (+18) · Remote (+8)_
+13. **[52] Werkstudent Office & Eventmanagement (m/w/d)** — Franklin Institute (München) · Arbeitnow
+   https://www.arbeitnow.com/jobs/companies/franklin-institute/werkstudent-office-eventmanagement-munchen-176355
    _Title matches "student" (+18) · 2 of your skills appear (+12) · Student / entry-level wording (+14)_
-5. **[52] Working Student - Brand Communications** — Clovirtualfashion (Munich) · Arbeitnow
-   https://www.arbeitnow.com/jobs/companies/clovirtualfashion/working-student-brand-communications-munich-266165
+14. **[52] Werkstudent Datenschutz & Compliance (m/w/d)** — Franklin Institute (München) · Arbeitnow
+   https://www.arbeitnow.com/jobs/companies/franklin-institute/werkstudent-datenschutz-compliance-munchen-91133
    _Title matches "student" (+18) · 2 of your skills appear (+12) · Student / entry-level wording (+14)_
-6. **[52] Machine Learning Engineer Intern** — Noialabs (Paris) · Arbeitnow
-   https://www.arbeitnow.fr/jobs/companies/noialabs/machine-learning-engineer-intern-paris-417923
-   _Title matches "intern" (+18) · 2 of your skills appear (+12) · Student / entry-level wording (+14)_
-7. **[46] Tech Lead Full-Stack Rails Engineer** — Mitre Media (USA, Canada, USA timezones) · Remotive
+15. **[52] Werkstudent Operations Management (m/w/d)** — Franklin Institute (München) · Arbeitnow
+   https://www.arbeitnow.com/jobs/companies/franklin-institute/werkstudent-operations-management-munchen-180132
+   _Title matches "student" (+18) · 2 of your skills appear (+12) · Student / entry-level wording (+14)_
+16. **[50] Werkstudent (m/w/d) - IT Consulting & KI** — MGRP (Frankfurt am Main) · Arbeitnow
+   https://www.arbeitnow.com/jobs/companies/mgrp/werkstudent-it-consulting-ki-frankfurt-am-main-115394
+   _Title matches "student" (+18) · 7 of your skills appear (+24) · Posted in the last 48h (+8)_
+17. **[50] DevOps | Practice Cloud Transformation** — MARGO (Paris) · Arbeitnow
+   https://www.arbeitnow.fr/jobs/companies/margo/devops-practice-cloud-transformation-paris-311627
+   _Title matches "devops" (+18) · 5 of your skills appear (+24) · Posted in the last 48h (+8)_
+18. **[46] Tech Lead Full-Stack Rails Engineer** — Mitre Media (USA, Canada, USA timezones) · Remotive
    https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746
    _6 of your skills appear (+24) · Remote (+8) · Location fits: USA, Canada, USA timezones (+10)_
-8. **[46] Talent & People Strategy Internship (all genders)** — Lio (Munich Office) · Arbeitnow
-   https://www.arbeitnow.com/jobs/companies/lio/talent-people-strategy-internship-all-genders-munich-49549
+19. **[46] Junior Data Engineer (m/w/d) – Schwerpunkt Data Warehouse und KI** — OSCAR GmbH (Cologne) · Arbeitnow
+   https://www.arbeitnow.com/jobs/companies/oscar-gmbh/junior-data-engineer-schwerpunkt-data-warehouse-und-ki-cologne-370005
+   _7 of your skills appear (+24) · Student / entry-level wording (+14) · Posted in the last 48h (+8)_
+20. **[46] Founder's Associate Intern - Serial Founders ($100M+ Exit)** — finperks GmbH (Berlin) · Arbeitnow
+   https://www.arbeitnow.com/jobs/companies/finperks-gmbh/founders-associate-intern-serial-founders-100m-exit-berlin-255831
    _Title matches "intern" (+18) · 1 of your skills appear (+6) · Student / entry-level wording (+14)_
-9. **[46] Associate, Data Engineering, UK (Entry Level)** — wppmedia (London) · Arbeitnow
-   https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-data-engineering-uk-entry-level-london-219692
-   _5 of your skills appear (+24) · Student / entry-level wording (+14) · Posted in the last 48h (+8)_
-10. **[46] Partnership Associate (Intern)** — Strava (Strava Paris) · Arbeitnow
-   https://www.arbeitnow.fr/jobs/companies/strava/partnership-associate-intern-paris-306550
-   _Title matches "intern" (+18) · 1 of your skills appear (+6) · Student / entry-level wording (+14)_
-11. **[46] SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales** — BrowserStack (Asia) · RemoteOK
-   https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234
-   _Title matches "automation" (+18) · 2 of your skills appear (+12) · Remote (+8)_
-12. **[46] Service Operations Lead** — Valsoft Corporation (Canada Only) · RemoteOK
+21. **[46] Full Stack Engineer - London - Theodo UK** — Theodo (London) · Arbeitnow
+   https://www.arbeitnow.co.uk/jobs/companies/theodo/full-stack-engineer-london-theodo-uk-102534
+   _8 of your skills appear (+24) · Student / entry-level wording (+14) · Posted in the last 48h (+8)_
+22. **[46] IAM Software Engineer** — Swissitsecuritygroup (Waardenburg, Gelderland) · Arbeitnow
+   https://www.arbeitnow.nl/jobs/companies/swissitsecuritygroup/iam-software-engineer-waardenburg-gelderland-84401
+   _4 of your skills appear (+24) · Student / entry-level wording (+14) · Posted in the last 48h (+8)_
+23. **[46] Service Operations Lead** — Valsoft Corporation (Canada Only) · RemoteOK
    https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083
    _5 of your skills appear (+24) · Remote (+8) · Location fits: Canada Only (+10)_
-13. **[44] Security Engineer – Offensive Automation & WAF (m/f/d)** — Auto1Group (HQ Berlin - Bergmannstr 214|Bergmannstr) · Arbeitnow
-   https://www.arbeitnow.com/jobs/companies/auto1group/security-engineer-offensive-automation-waf-hq-berlin-bergmannstr-214bergmannstr-206935
-   _Title matches "automation" (+18) · 3 of your skills appear (+18) · Posted in the last 48h (+8)_
-14. **[44] Full-Stack Engineer (Backend Leaning) - Payments Engineering** — ElevenLabs (Remote) · Arbeitnow
-   https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615
-   _3 of your skills appear (+18) · Remote (+8) · Location fits: Remote (+10)_
-15. **[44] Full-Stack Engineer (Backend Leaning) - Platform Engineering** — ElevenLabs (Remote) · Arbeitnow
-   https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255
-   _3 of your skills appear (+18) · Remote (+8) · Location fits: Remote (+10)_
-16. **[40] Remote Office Assistant** — Coalition Technologies  (Worldwide) · Remotive
-   https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495
-   _3 of your skills appear (+18) · Student / entry-level wording (+14) · Remote (+8)_
-17. **[40] .NET Developer** — BDR Solutions, LLC (United States) · Himalayas
-   https://himalayas.app/companies/bdr-solutions-llc/jobs/net-developer?utm_source=api
-   _4 of your skills appear (+24) · Remote (+8) · Posted in the last 48h (+8)_
-18. **[40] Lead Full Stack Engineer** — Aker Systems (UK) · Jobicy
-   https://jobicy.com/jobs/170154-lead-full-stack-engineer
-   _12 of your skills appear (+24) · Remote (+8) · Posted in the last 48h (+8)_
-19. **[40] Software Engineer Supernetwork** — Twilio (Ireland) · Jobicy
-   https://jobicy.com/jobs/170153-software-engineer-supernetwork
-   _4 of your skills appear (+24) · Remote (+8) · Posted in the last 48h (+8)_
-20. **[40] Lead Data Engineer (Active SC clearance)** — Aker Systems (UK) · Jobicy
-   https://jobicy.com/jobs/170138-lead-data-engineer-active-sc-clearance-2
-   _7 of your skills appear (+24) · Remote (+8) · Posted in the last 48h (+8)_
-21. **[40] Software Engineer (L2) Supernetwork** — Twilio (Estonia) · Jobicy
-   https://jobicy.com/jobs/170137-software-engineer-l2-supernetwork-2
-   _4 of your skills appear (+24) · Remote (+8) · Posted in the last 48h (+8)_
+24. **[44] DevOps Engineer** — Prima (London) · Arbeitnow
+   https://www.arbeitnow.co.uk/jobs/companies/prima/devops-engineer-london-464191
+   _Title matches "devops" (+18) · 3 of your skills appear (+18) · Posted in the last 48h (+8)_
+25. **[42] Commissioning Field Technician II** — DLB Associates (United States) · Himalayas
+   https://himalayas.app/companies/dlb-associates/jobs/commissioning-field-technician-ii?utm_source=api
+   _2 of your skills appear (+12) · Student / entry-level wording (+14) · Remote (+8)_
 
 _Drafts of cover letters, tailored resumes and screening answers are generated in the full JobPilot app (see README)._
